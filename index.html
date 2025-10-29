@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Sumit Codes | Tailwind Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="bg-white shadow-lg px-6 py-4 flex justify-between items-center">
+      <span class="text-2xl font-extrabold text-indigo-700">Sumit Codes</span>
+      <div class="flex gap-4 items-center">
+        <a href="#about" class="text-lg font-medium text-gray-700 hover:text-indigo-600">About</a>
+        <a href="#project" class="text-lg font-medium text-gray-700 hover:text-indigo-600">Project</a>
+        <a href="#contact" class="text-lg font-medium text-gray-700 hover:text-indigo-600">Contact</a>
+        <button onclick="document.body.classList.toggle('dark')" class="px-3 py-1 bg-gray-200 rounded hover:bg-gray-300">Toggle Dark</button>
+      </div>
+    </nav>
+
+    <main class="bg-background min-h-screen py-16 flex flex-col items-center">
+    
+      <section class="text-center max-w-lg mx-auto mt-8">
+        <h1 class="text-4xl md:text-5xl font-bold text-primary mb-4">I Learned Tailwind CSS!</h1>
+        <p class="text-lg text-gray-700 dark:text-gray-200 mb-6">
+          Excited to share my first <span class="font-semibold text-indigo-600">Tailwind project</span>—a beautiful responsive landing page!
+        </p>
+      </section>
+
+    
+      <section id="project" class="w-full max-w-3xl mt-8 px-4 flex flex-col items-center">
+        <div class="bg-white dark:bg-gray-800 shadow rounded-xl p-8 flex flex-col md:flex-row gap-6 items-center">
+          <img src="https://d2u1z1lopyfwlx.cloudfront.net/thumbnails/9284e7cc-759f-55d9-b17c-c71b1002b56c/e0768043-f16d-5667-a3cd-c51a212d68ac.jpg" alt="Tailwind Logo" class="w-24 h-24 object-contain mb-4 md:mb-0" />
+          <div>
+            <h2 class="text-2xl font-bold mb-2 text-indigo-700 dark:text-indigo-300">Features</h2>
+            <ul class="list-disc pl-6 text-md text-gray-700 dark:text-gray-300 mb-2">
+              <li>Responsive design</li>
+              <li>Modern Navbar with links</li>
+              <li>Dark/Light mode toggle</li>
+              <li>Minimal Tailwind code</li>
+            </ul>
+            <a href="#contact"
+                class="inline-block mt-3 px-6 py-2 rounded shadow font-bold bg-indigo-500 hover:bg-indigo-700 text-white transition-colors">
+              Let’s Connect
+            </a>
+          </div>
+        </div>
+      </section>
+
+ 
+      <section class="mt-12 max-w-2xl mx-auto px-4">
+        <h2 class="text-center text-xl font-bold text-primary mb-6">Feature Grid</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+          <div class="bg-teal-400 text-white p-4 rounded-lg text-center font-semibold shadow hover:scale-105 transition-transform">Clean UI</div>
+          <div class="bg-indigo-400 text-white p-4 rounded-lg text-center font-semibold shadow hover:scale-105 transition-transform">Responsive</div>
+          <div class="bg-teal-400 text-white p-4 rounded-lg text-center font-semibold shadow hover:scale-105 transition-transform">Dark Mode</div>
+          <div class="bg-indigo-400 text-white p-4 rounded-lg text-center font-semibold shadow hover:scale-105 transition-transform">Fast</div>
+          <div class="bg-teal-400 text-white p-4 rounded-lg text-center font-semibold shadow hover:scale-105 transition-transform">Tailwind Only</div>
+          <div class="bg-indigo-400 text-white p-4 rounded-lg text-center font-semibold shadow hover:scale-105 transition-transform">Modern Design</div>
+        </div>
+      </section>
+
+   
+      <section id="contact" class="mt-12 text-center">
+        <h2 class="text-xl font-bold mb-4 text-indigo-700 dark:text-indigo-300">Reach Out</h2>
+        <a href="mailto:25413sumit@gmail.com"
+          class="inline-block px-6 py-3 rounded bg-teal-500 text-white font-bold hover:bg-teal-700 transition">Email Me</a>
+      </section>
+    </main>
+
+    <footer class="w-full py-4 bg-indigo-800 text-white text-center mt-8 font-medium">&copy; 2025 Sumit Codes</footer>
+  </body>
+</html>

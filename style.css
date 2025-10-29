@@ -1,0 +1,19 @@
+:root {
+  --color-background: #fff;
+  --color-primary: #1f2937;
+}
+
+.dark {
+  --color-background: #1f2937;
+  --color-primary: #fff;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-primary);
+  transition: background 0.4s, color 0.4s;
+}
+
+h1, h2, .text-primary {
+  color: var(--color-primary);
+}
